@@ -1,0 +1,19 @@
+server:
+  port: 2333
+
+lavalink:
+  server:
+    password: "eclipsepassword"
+
+plugins: []
+
+metrics:
+  prometheus:
+    enabled: false
+
+sentry:
+  dsn: ""
+
+logging:
+  level:
+    root: INFO
